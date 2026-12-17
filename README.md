@@ -1,37 +1,46 @@
+<div align="center">
+
 # Johan Hernández
+### Python Backend · Odoo/ERP · Applied AI
 
-I build Python backend systems.
-I connect ERP, WMS, and industrial operations.
-I work from Tarazona, Spain.
-I can relocate in Europe.
-I work in Spanish and technical English.
+I build backend systems for real operations.  
+I connect ERP, WMS, data, and industrial processes.
 
-## Proof
+Tarazona, Spain · Open to relocate in Europe · Spanish native · Technical English B2
 
-- Multiverse Computing, 2022-09 to 2023-07.
-  I used Python, SciPy, NumPy, and D-Wave Ocean.
-  I worked on QUBO optimization for machining.
-- Landoo, 2024-01 to 2024-11.
-  I worked as an Odoo functional logistics consultant.
-  I covered MRP, logistics, CRM, and GAP analysis.
-- Adakar / Danokar, 2025-08 to 2026-01.
-  I used SQL in RedPrairie WMS.
-  I built REST integrations with logistics operators.
+[LinkedIn](https://www.linkedin.com/in/johan-hern%C3%A1ndez/) · [Portfolio repo](https://github.com/Johanxd43/Portfolio)
+
+</div>
+
+## Proof in 10 seconds
+
+| Where | What I did | Evidence |
+|---|---|---|
+| Multiverse Computing · 2022-09 to 2023-07 | Python QUBO optimization for machining. SciPy, NumPy, D-Wave Ocean. | Quantum-industrial differential |
+| Landoo · 2024-01 to 2024-11 | Odoo functional logistics. MRP, CRM, GAP, Python automation. | Odoo partner work |
+| Adakar / Danokar · 2025-08 to 2026-01 | SQL in RedPrairie WMS. REST integrations with logistics operators. | WMS integration work |
+| Herraincol · 2026 | Family workshop operations, quotes, commercial work, Odoo web. | Operations + ERP |
 
 ## Selected work
 
-- [Portfolio](https://github.com/Johanxd43/Portfolio) — Case studies: problem, decision, evidence.
-- [transcriber-v2t](https://github.com/Johanxd43/transcriber-v2t) — Python transcription, diarization, and summary.
-- [AplicacionSwingMVC](https://github.com/Johanxd43/AplicacionSwingMVC) — Java Swing with MVC pattern.
+- **[Portfolio](https://github.com/Johanxd43/Portfolio)** — Case studies. Problem. Decision. Evidence.
+- **[transcriber-v2t](https://github.com/Johanxd43/transcriber-v2t)** — Python transcription, diarization, and summary.
+- **[AplicacionSwingMVC](https://github.com/Johanxd43/AplicacionSwingMVC)** — Java Swing with MVC pattern.
 
-## Stack
+## Stack I can defend
 
-Python · FastAPI · REST APIs · PostgreSQL · Odoo · WMS · Docker · LLM/RAG
+`Python` `FastAPI` `REST APIs` `PostgreSQL` `Odoo` `WMS` `Docker` `LLM/RAG` `GitHub Actions`
 
-## Contact
+## What I seek
 
-[LinkedIn](https://www.linkedin.com/in/johan-hern%C3%A1ndez/)
-I seek remote work in Spain.
-I also seek hybrid work near Zaragoza.
-I do not claim a finished engineering degree.
-I do not claim senior level.
+- Remote Python backend, applied AI, or Odoo work in Spain.
+- Hybrid work near Zaragoza.
+- Relocation in Europe for ERP, WMS, support, or backend roles.
+- Clear scope. Real users. Measurable result.
+
+## Honest limits
+
+I do not claim a finished engineering degree.  
+I do not claim senior level.  
+I do not claim CNC operator as my main profile.  
+I show evidence. I do not use empty adjectives.
